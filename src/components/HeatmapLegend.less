@@ -1,0 +1,47 @@
+.heatmap-legend {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 16px 0;
+  
+  .heatmap-legend-bar {
+    display: flex;
+    border-radius: 2px;
+    overflow: hidden;
+    height: 20px;
+    width: 100%;
+    max-width: 100%;
+    
+    .heatmap-legend-segment {
+      flex: 1;
+      height: 100%;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 500;
+      min-width: 40px;
+    }
+  }
+  
+  .heatmap-legend-labels {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    justify-content: space-between;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #666;
+    
+    .heatmap-legend-label {
+      text-align: center;
+      min-width: 30px;
+    }
+  }
+}
+@media screen and (min-width: 768px) {
+  .heatmap-legend {
+    max-width: 600px;
+  }
+}
